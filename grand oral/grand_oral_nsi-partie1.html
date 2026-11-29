@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Oral NSI - Partie 1 : Les obstacles à l'accessibilité hors ligne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="menu">
+    <nav>
+      <ul>
+        <li><a href="NSI-GO.html">Grand oral de NSI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>I. Les obstacles à l’accessibilité hors ligne</h1>
+
+    <section>
+      <h2>A. Perte de connexion</h2>
+      <p>Quand on perd sa connexion internet, que ce soit en wifi ou en données mobiles, les sites web deviennent souvent inutilisables.</p>
+      <p>Par exemple, si on était en train de consulter une page importante, elle peut arrêter de charger d’un seul coup et certaines fonctionnalités ne marchent plus du tout.</p>
+      <p>Cela peut être très frustrant, surtout lorsque l’on a vraiment besoin d’accéder rapidement aux informations.</p>
+      <p>Ce problème arrive souvent dans les transports, dans les zones où le réseau est faible ou encore lorsque beaucoup de personnes utilisent internet au même moment.</p>
+      <p>Pourtant, aujourd’hui, on utilise les sites web pour presque tout : travailler, communiquer, regarder des vidéos ou consulter des documents importants.</p>
+    </section>
+
+    <section>
+      <h2>B. Site inutilisable</h2>
+      <p>Le problème principal est que la plupart des sites web dépendent totalement d’internet pour fonctionner.</p>
+      <p>En réalité, les données ne sont pas stockées directement sur notre téléphone ou notre ordinateur.</p>
+      <p>Le web fonctionne grâce à une architecture Client-Serveur. Cela signifie que notre navigateur, qu’on appelle le client, doit envoyer des requêtes HTTP à un serveur distant afin de récupérer les pages, les images ou les données nécessaires au fonctionnement du site.</p>
+      <p>Cette communication repose sur les protocoles réseaux du modèle TCP/IP, qui permettent aux données de circuler à travers internet entre le client et le serveur.</p>
+      <p>On peut aussi relier ce fonctionnement au modèle OSI étudié en NSI, où plusieurs couches réseau interviennent pour transmettre les données correctement jusqu’au navigateur.</p>
+      <p>Donc lorsqu’il n’y a plus de connexion, cette communication devient impossible.</p>
+      <p>Le site ne peut alors plus charger les pages demandées et l’utilisateur peut se retrouver avec une page blanche, un message d’erreur ou un chargement infini.</p>
+      <p>Parfois, même si une page a déjà été ouverte auparavant, il devient impossible d’y accéder à nouveau hors ligne.</p>
+      <p>Cela montre les limites du fonctionnement classique du web.</p>
+    </section>
+
+    <section>
+      <h2>C. Mauvaise expérience utilisateur</h2>
+      <p>Tous ces problèmes créent une mauvaise expérience pour l’utilisateur.</p>
+      <p>Aujourd’hui, on a l’habitude que les applications soient rapides et accessibles immédiatement.</p>
+      <p>Donc lorsqu’un site cesse complètement de fonctionner à cause d’une coupure réseau, cela peut rapidement énerver les utilisateurs et donner une impression de manque de fiabilité.</p>
+      <p>Certaines personnes peuvent même abandonner complètement un site si elles rencontrent trop de problèmes.</p>
+      <p>Cela devient aussi un problème d’accessibilité numérique, car tout le monde ne possède pas une connexion stable en permanence.</p>
+      <p>C’est justement pour répondre à ces difficultés que des technologies comme le cache, les service workers ou encore le stockage local ont été développées.</p>
+    </section>
+ </main>
+    <nav class="pagination">
+      <ul>
+        <li><a href="NSI-GO.html">Sommaire</a></li>
+        <li><a href="grand_oral_nsi-intro.html">Introduction</a></li>
+        <li><a href="grand_oral_nsi-partie2.html">Partie II</a></li>
+        <li><a href="grand_oral_nsi-conclusion.html">Conclusion</a></li>
+      </ul>
+    </nav>
+ 
+</body>
+</html>

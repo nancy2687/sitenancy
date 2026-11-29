@@ -1,0 +1,10 @@
+# algorithme de recherche séquentielle
+def chercher(liste,x):
+    """recherche l'entier v dans une liste triée 
+    renvoie la position de v s'il est dans la liste, False sinon 
+    liste : une liste"""
+    for i in liste : # i pârcourt tout les élements de la liste 
+        if i== x:
+            return True# si ce return est effectué on sort de la fonction 
+    return False # toute la boucle à été effectué sans trouver x
+    print(chercher(L,60))# False

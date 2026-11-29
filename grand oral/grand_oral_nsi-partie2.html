@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Oral NSI - Partie 2 : Les solutions invisibles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="menu">
+    <nav>
+      <ul>
+        <li><a href="NSI-GO.html">Grand oral de NSI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>II. Les solutions invisibles</h1>
+
+    <section>
+      <h2>A. Cache</h2>
+      <p>Pour résoudre ces problèmes, les développeurs utilisent d’abord le cache.</p>
+      <p>Le cache est un emplacement de stockage temporaire permettant de conserver des copies de fichiers ou de données.</p>
+      <p>Le principe est assez simple : certaines ressources du site, comme les images, les fichiers CSS ou les pages déjà consultées, sont enregistrées directement sur l’appareil de l’utilisateur.</p>
+      <p>Grâce à cela, le navigateur n’a pas besoin de tout re-télécharger à chaque visite.</p>
+      <p>Le site devient donc plus rapide, mais surtout certaines pages peuvent encore s’afficher même lorsqu’il n’y a plus de connexion internet.</p>
+      <p>Par exemple, si une personne a déjà ouvert une page auparavant, une version enregistrée peut être affichée depuis le cache au lieu d’être récupérée sur internet.</p>
+    </section>
+
+    <section>
+      <h2>B. Service Workers</h2>
+      <p>Un service worker est un script JavaScript qui fonctionne en arrière-plan dans le navigateur.</p>
+<p>Il agit comme un intermédiaire entre le site web et le réseau.</p>
+
+<p>Il peut intercepter les requêtes HTTP et décider si les données doivent être récupérées sur internet ou dans le cache local.</p>
+<p>Cela permet au site de continuer à fonctionner même sans connexion.</p>
+
+<p>Il peut aussi afficher une page hors ligne ou stocker des actions en attente jusqu’au retour du réseau.</p>
+<p>Cette technologie est au cœur des Progressive Web Apps.</p>
+    </section>
+
+    <section>
+      <h2>C. Stockage local</h2>
+      <p>Enfin, il existe aussi le stockage local.</p>
+      <p>Cette technologie permet de conserver directement sur l’appareil certaines données importantes de l’utilisateur.</p>
+      <p>Par exemple, un site peut sauvegarder des messages, des paramètres ou des documents afin qu’ils restent accessibles même sans connexion.</p>
+      <p>Contrairement au cache, qui sert surtout à stocker les fichiers du site, le stockage local permet plutôt de conserver des données dynamiques.</p>
+      <p>Certaines technologies comme IndexedDB permettent même de créer de véritables bases de données directement dans le navigateur.</p>
+      <p>Grâce à toutes ces solutions, les sites web deviennent plus rapides, plus fiables et surtout capables de fonctionner même lorsque la connexion internet disparaît temporairement.</p>
+    </section>
+ </main>
+    <nav class="pagination">
+      <ul>
+        <li><a href="NSI-GO.html">Sommaire</a></li>
+        <li><a href="grand_oral_nsi-intro.html">Introduction</a></li>
+        <li><a href="grand_oral_nsi-partie1.html">Partie I</a></li>
+       <li><a href="gr and_oral_nsi-partie3.html">Partie III</a></li>
+        <li><a href="grand_oral_nsi-conclusion.html">Conclusion</a></li>
+      </ul>
+    </nav>
+ 
+</body>
+</html>

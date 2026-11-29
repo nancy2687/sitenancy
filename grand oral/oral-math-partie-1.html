@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand oral Math - Partie 1 : Un espace combinatoire initial très vaste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="menu">
+    <nav>
+      <ul>
+        <li><a href="grand_oral.html">Accueil</a></li>
+        <li><a href="oral-math-lsf.html">Grand oral de math</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>I. Un espace combinatoire initial très vaste</h1>
+
+    <section>
+      <h2>A. Les paramètres d’un signe en LSF</h2>
+      <p>Il y a 5 paramètres dans un signe en LSF :</p>
+      <ul>
+        <li>Configuration de la main</li>
+        <li>Orientation de la main</li>
+        <li>Mouvements de la main</li>
+        <li>Emplacement de la main</li>
+        <li>Expression du visage</li>
+      </ul>
+      <p><strong>Le plus important est de toujours signer les signes avec la même main, c’est-à-dire la main avec laquelle vous écrivez.</strong></p>
+    </section>
+
+    <section>
+      <h2>B. Modélisation mathématique des combinaisons</h2>
+      <p>Pour les besoins du sujet, on suppose un nombre correspondant pour chaque paramètre :</p>
+      <ul>
+        <li>59 configurations possibles (ensemble C)</li>
+        <li>12 emplacements possibles (ensemble E)</li>
+        <li>3 orientations de la main possibles (ensemble O)</li>
+        <li>8 mouvements de la main possibles (ensemble M)</li>
+        <li>4 expressions faciales (ensemble F)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>C. Un nombre théorique très élevé</h2>
+      <p>Pour dénombrer les signes possibles, on utilise le principe multiplicatif :</p>
+      <p>Chaque signe est obtenu en choisissant :</p>
+      <ul>
+        <li>une configuration de main parmi 59 ;</li>
+        <li>un emplacement parmi 12 ;</li>
+        <li>une orientation parmi 3 ;</li>
+        <li>un mouvement parmi 8 ;</li>
+        <li>une expression faciale parmi 4.</li>
+      </ul>
+      <p>card(C × E × O × M × F) = 59 × 12 × 3 × 8 × 4 = 67 968.</p>
+      <p>Il existe donc théoriquement <strong>67 968 signes différents</strong>.</p>
+      <p>Cependant, ce résultat reste théorique. En réalité, tous les signes possibles ne sont pas utilisés. Certaines combinaisons seraient trop difficiles à réaliser, trop proches d’autres signes ou peu efficaces pour communiquer.</p>
+    </section>
+  </main>
+
+    <nav class="pagination">
+      <ul>
+        <li><a href="oral-math-intro.html">Introduction</a></li>
+        <li><a href="oral-math-lsf.html">Sommaire</a></li>
+        <li><a href="oral-math-partie-2.html">Partie II</a></li>
+        <li><a href="oral-math-conclusion.html">Conclusion</a></li>
+      </ul>
+    </nav>
+</body>
+</html>

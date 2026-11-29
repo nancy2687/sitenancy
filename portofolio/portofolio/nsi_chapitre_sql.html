@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSI Théorique - SQL</title>
+      <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>NSI - Théorique : SQL</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="nsi.html">Accueil NSI</a></li>
+            <li><a href="nsi_theorique.html">Théorique</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Chapitre : SQL</h2>
+        <p>Le SQL (Structured Query Language) est utilisé pour gérer des bases de données. Tout d'abord, il y a les schémas relationnels qu'il faut savoir faire, puis on peut les créer sur l'ordinateur avec des commandes SQL.</p>
+        <h3>Voici un tableau qui résume les principales commandes SQL à connaître et leurs fonctions :</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Commandes SQL</th>
+                    <th>Fonctionnalités principales</th>
+                    <th>Exemples</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SELECT</td>
+                    <td>Permet de choisir les attributs à afficher. Si on met une * cela indique tous les attributs.</td>
+                    <td rowspan="2">SELECT nomEleve, prenomEleve FROM Eleves <br><br> SELECT * FROM article</td>
+                </tr>
+                <tr>
+					<td>FROM</td>
+					<td> suivi d'un ou de plusieurs noms de table </td>
+                </tr>
+                <tr>
+					<td> WHERE </td>
+					<td> C'est une restriction ca sert a selectionner seulement certains enregistrements</td>
+					<td> SELECT Pays FROM Nations WHERE PIB > 10000; </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        &copy; 2025 Portfolio NSI
+    </footer>
+</body>
+</html>

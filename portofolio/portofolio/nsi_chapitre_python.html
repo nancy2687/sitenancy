@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSI Théorique - Python de base</title>
+       <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+ <header>
+        <h1>NSI - Théorique : Python de base </h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="nsi.html">Accueil NSI</a></li>
+            <li><a href="nsi_theorique.html">Théorique</a></li>
+        </ul>
+    </nav>
+
+    <main>
+		<h2> Chapitre : Python de base </h2>
+		<h3> 1. Les dictionnaires  </h3>
+		<p> 
+
+    Définition:
+
+    Un dictionnaire en Python est un objet contenant des paires de clés-valeurs.
+
+        Les clés sont des éléments non modifiables et doivent être uniques. Elles ont pour types des objets immuables comme les entiers, les chaînes de caractères, les tuples.
+
+                Les valeurs associées au clés sont elles modifiables et peuvent être de n’importe quel type
+
+</p>
+<p> 
+    On crée un dictionnaire vide soit en utilisant la commande dict(), soit en utilisant des accolades {}.<br>
+
+
+dico_1 = dict() #On crée un dico vide<br>
+
+
+
+dico_2 = {} # On crée un autre dico vide</p>
+<p> 
+    Pour créer un dictionnaire directement avec des paires clés-valeurs, on utilise exclusivement les accolades. Une valeur est associée à une clé selon la syntaxe clé : valeur et les différente paires sont séparées par des virgules.
+
+<br>
+pokemon_1 = { "nom": "bulbizarre" , "type": "plante"}
+
+<br>
+
+pokemon_2 = {"nom": "herbizarre", "type": "plante"}
+
+<br>
+
+pokedex ={1: pokemon_1 ,2: pokemon_2 } # dictionnaire de dictionnaires !
+
+
+</p>
+<p> On peut ajouter un couple clé-valeur à un dictionnaire à condition que la clé soit bien unique. Pour cela, il suffit de faire dictionnaire[clé]=valeur.</p>
+<p> On peut modifier la valeur associée à une clé mais pas cette clé. Pour cela, on utilise à nouveau la commande dictionnaire[clé]=valeur.
+<br>
+Exemple: 
+
+On a crée un dictionnaire pour Carapuce mais celui-ci n’a pas le bon type, on le modifie donc pour corriger cela
+
+<br>
+
+pokemon_7 = {'nom' : "carapuce","type":"foudre"}
+
+<br>
+
+pokemon_7["type"] = "eau"
+
+<br>
+
+pokemon_7</p>
+
+
+<p> On peut supprimer un couple clé-valeur d’un dictionnaire en indiquant la clé du couple à supprimer grâce à la commande dico.pop(clé).<br>
+
+Exemple :
+
+On a récupéré un dictionnaire pour Dracaufeu mais celui-ci comporte l’élément ’plat favori’ dont on ne veut pas, on le supprime donc
+
+<br>
+
+pokemon_6 = {"nom":"dracaufeu","type":"feu","plat favoris":"risotto au piment rouge"}
+
+<br>
+
+pokemon_6.pop("plat favoris")
+
+<br>
+
+pokemon_6
+
+{'nom': 'dracaufeu', 'type': 'feu'} </p>
+
+
+
+
+

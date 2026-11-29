@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nancy Apps - Menu Global</title>
+    <!-- Lien vers Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== RESET ET VARIABLES ===== */
+        :root {
+            --primary-color: #6a5acd; /* Violet clair */
+            --secondary-color: #9370db; /* Violet plus clair */
+            --accent-color: #ff6b6b; /* Rose corail */
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --dark-bg: #2c3e50;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --border-radius: 10px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--light-bg), #e0f7fa);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        /* ===== EN-TÊTE ===== */
+        header {
+            background: linear-gradient(135deg, var(--dark-bg), #1a237e);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* ===== CONTAINER PRINCIPAL ===== */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* ===== BARRE DE RECHERCHE (OPTIONNELLE) ===== */
+        .search-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        #search {
+            width: 50%;
+            padding: 0.8rem;
+            border: 2px solid var(--primary-color);
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        #search:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(255, 107, 107, 0.3);
+        }
+
+        /* ===== GRID DES CARTES ===== */
+        .sites-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .site-card {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .site-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(106, 90, 205, 0.1), rgba(147, 112, 219, 0.1));
+        }
+
+        .card-content {
+            padding: 1rem;
+        }
+
+        .card-content h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .card-content p {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            transform: scale(1.05);
+        }
+
+        /* ===== PIED DE PAGE ===== */
+        footer {
+            background: var(--dark-bg);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 0.5rem;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .sites-grid {
+                grid-template-columns: 1fr;
+            }
+            #search {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <h1>Nancy Apps</h1>
+        <p>Bienvenue dans mon univers numérique</p>
+    </header>
+
+    <!-- Barre de recherche (optionnelle) -->
+    <div class="search-container">
+        <input type="text" id="search" placeholder="Rechercher un site...">
+    </div>
+
+    <!-- Grille des sites -->
+    <div class="container">
+        <div class="sites-grid">
+            <!-- Carte pour Site 1 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Site Principal</h3>
+                    <p>Mon site vitrine et portfolio.</p>
+                    <a href="html/site-web-html/site-html-01-06-24.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 2 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Bac Français</h3>
+                    <p>Ressources et révisions pour le bac de français.</p>
+                    <a href="bac-francais-html/revisions-bacblanc-français.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 3 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-hands"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Sur la LSF</h3>
+                    <p>Présentation de la Langue des Signes Française.</p>
+                    <a href="LSF/site-LSF/presentation-de-la-LSF-1.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 4 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Révisions Maths</h3>
+                    <p>Exercices et cours de maths pour la première.</p>
+                    <a href="math/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 5 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Révisions NSI</h3>
+                    <p>Ressources en Numérique et Sciences Informatiques.</p>
+                    <a href="NSI_site/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 6 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Ma Vie (Blog)</h3>
+                    <p>Mon blog personnel et réflexions.</p>
+                    <a href="MYLIFE/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+
+            <!-- Carte pour Site 7 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Révisions Bac</h3>
+                    <p>NSI, Maths et Philosophie pour le baccalauréat.</p>
+                    <a href="portofolio/portofolio/revisions_bac_spe.html" class="btn">Visiter</a>
+                </div>
+            </div>
+<!-- Carte pour Site 8 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="card-content">
+                    <h3>GRAND ORAL</h3>
+                    <p>Grand oral de math et de NSI</p>
+                    <a href="grand oral/grand_oral.html" class="btn">Visiter</a>
+                </div>
+            </div>
+            <!-- Carte pour Site 9 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Site pour l'Anglais</h3>
+                    <p>Ressources et écris en Anglais</p>
+                    <a href="anglais/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+            <!-- Carte pour Site 10 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Site en breton </h3>
+                    <p> Apprendre l'Italien </p>
+                    <a href="italien/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+              <!-- Carte pour Site 11 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Site en Breton </h3>
+                    <p> Apprendre l'Italien </p>
+                    <a href="breton/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+            <!-- Carte pour Site 12 -->
+            <div class="site-card">
+                <div class="card-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Site en Allemand</h3>
+                    <p>Vocabulaire et ressources en allemand.</p>
+                    <a href="allemand/accueil.html" class="btn">Visiter</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 NancyApps | Développeuse Passionnée</p>
+     <!--   <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div> -->
+    </footer>
+</body>
+</html>

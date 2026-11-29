@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+.container, main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+p {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  line-height: 1.6;
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+#menu {
+  background-color: rgba(0,0,0,0.4);
+  padding: 10px 0;
+}
+
+#menu ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#menu li {
+  margin: 8px;
+}
+
+#menu li a {
+  padding: 10px 18px;
+  background-color: white;
+  color: #1e3c72;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#menu li a:hover {
+  background-color: #ffd700;
+  transform: scale(1.05);
+}
+
+.container ul, main ul {
+  list-style: none;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.container li, main li {
+  margin-bottom: 0.5rem;
+  padding: 0.3rem 0;
+  position: relative;
+}
+
+.container li::before, main li::before {
+  content: "•";
+  color: #ffd700;
+  position: absolute;
+  left: -1.2rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.pagination ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 1rem;
+}
+
+.pagination li a {
+  color: #FF00B3;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  transition: 0.3s;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.pagination li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+a:not(#menu a):not(.pagination a) {
+  color: #FF00B3;
+  text-decoration: none;
+}
+
+a:not(#menu a):not(.pagination a):hover {
+  text-decoration: underline;
+}
+
+.formula {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 1.5rem auto;
+  max-width: 80%;
+}
+
+@media (max-width: 768px) {
+  p, .formula {
+    padding: 15px;
+    font-size: 1.2rem;
+  }
+
+  #menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
